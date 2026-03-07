@@ -664,8 +664,7 @@ public class ProblemZ3BitVector extends ProblemGeneral {
                 return ctx.mkBVMul(ctx.mkBV(value, this.bitVectorLength), (BitVecExpr) exp);
             } else if (exp instanceof IntExpr) {
                 return ctx.mkMul(ctx.mkInt(value), (IntExpr) exp);
-            } 
-            else {
+            } else {
                 throw new RuntimeException();
             }
         } catch (Exception e) {
