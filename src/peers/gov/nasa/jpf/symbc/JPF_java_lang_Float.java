@@ -5,6 +5,7 @@ import gov.nasa.jpf.vm.MJIEnv;
 import gov.nasa.jpf.vm.NativePeer;
 import gov.nasa.jpf.symbc.numeric.SymbolicReal;
 
+// Peer for Float.parseFloat(String) to support symbolic execution
 public class JPF_java_lang_Float extends NativePeer {
 
     @MJI
