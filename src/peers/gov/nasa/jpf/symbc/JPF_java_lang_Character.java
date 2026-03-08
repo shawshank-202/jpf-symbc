@@ -4,7 +4,7 @@ import gov.nasa.jpf.annotation.MJI;
 import gov.nasa.jpf.symbc.numeric.SymbolicInteger;
 import gov.nasa.jpf.vm.MJIEnv;
 import gov.nasa.jpf.vm.NativePeer;
-
+// Peer implementations for Character API methods used during symbolic execution
 public class JPF_java_lang_Character extends NativePeer {
 
     @MJI
